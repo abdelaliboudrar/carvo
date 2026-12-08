@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trouvez un garage de confiance ou demandez une assistance automobile au Maroc.">
+  <title>AutoHelp — Assistance automobile au Maroc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AutoHelp accueil"><span class="brand-mark">A</span><span>auto<span class="brand-accent">help</span></span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Ouvrir le menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-i18n="navHome">Accueil</a>
+      <a href="#garages" data-i18n="navGarages">Trouver un garage</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#how" data-i18n="navHow">Comment ça marche</a>
+      <a href="#partners" data-i18n="navPartner">Devenir partenaire</a>
+    </nav>
+    <div class="header-actions">
+      <select id="languageSelect" aria-label="Language">
+        <option value="fr">FR</option><option value="ar">العربية</option><option value="en">EN</option>
+      </select>
+      <button class="btn btn-light" id="loginBtn" data-i18n="login">Connexion</button>
+      <a class="btn btn-primary header-cta" href="#search" data-i18n="findHelp">Trouver de l'aide</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">L'assistance automobile, simplifiée</span></div>
+        <h1 data-i18n="heroTitle">Votre voiture a besoin d'aide ?<br><span>Trouvez le bon garage.</span></h1>
+        <p class="hero-copy" data-i18n="heroCopy">Comparez les garages, demandez des devis et réservez un rendez-vous. Ou faites venir un mécanicien là où vous êtes.</p>
+        <div class="hero-trust">
+          <span>✓ <span data-i18n="trust1">Garages vérifiés</span></span>
+          <span>✓ <span data-i18n="trust2">Devis comparables</span></span>
+          <span>✓ <span data-i18n="trust3">Partout au Maroc</span></span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-car">🚙</div>
+        <div class="floating-card card-location"><span class="mini-icon">⌖</span><div><b data-i18n="nearYou">Près de vous</b><small data-i18n="nearCopy">Des professionnels disponibles</small></div></div>
+        <div class="floating-card card-check"><span class="check-icon">✓</span><div><b data-i18n="verified">Professionnel vérifié</b><small data-i18n="verifiedCopy">Profil contrôlé</small></div></div>
+      </div>
+    </section>
+
+    <section class="search-wrap" id="search">
+      <div class="search-heading"><div><span class="section-kicker" data-i18n="startHere">COMMENCEZ ICI</span><h2 data-i18n="searchTitle">De quoi votre voiture a-t-elle besoin ?</h2></div><span class="secure-note">🔒 <span data-i18n="private">Vos informations restent privées</span></span></div>
+      <form id="searchForm" class="search-panel">
+        <label class="field problem-field"><span data-i18n="problemLabel">Décrivez votre problème ou choisissez un service</span><input id="problemInput" type="text" placeholder="Ex. : Ma voiture ne démarre pas..." data-i18n-placeholder="problemPlaceholder"></label>
+        <label class="field"><span data-i18n="serviceLabel">Service</span><select id="serviceSelect"><option value="" data-i18n="allServices">Tous les services</option><option value="Mécanique">Mécanique</option><option value="Batterie">Batterie</option><option value="Pneus">Pneus</option><option value="Freinage">Freinage</option><option value="Diagnostic">Diagnostic</option><option value="Climatisation">Climatisation</option><option value="Remorquage">Remorquage</option></select></label>
+        <label class="field"><span data-i18n="cityLabel">Ville</span><select id="citySelect"><option value="" data-i18n="allMorocco">Tout le Maroc</option><option>Agadir</option><option>Casablanca</option><option>Rabat</option><option>Marrakech</option><option>Tanger</option><option>Fès</option><option>Oujda</option></select></label>
+        <label class="field"><span data-i18n="typeLabel">Type d'assistance</span><select id="typeSelect"><option value="all" data-i18n="anyType">Peu importe</option><option value="garage" data-i18n="atGarage">Au garage</option><option value="mobile" data-i18n="mobile">Mécanicien mobile</option></select></label>
+        <button class="btn btn-primary search-button" type="submit"><span data-i18n="search">Rechercher</span> <span>→</span></button>
+      </form>
+      <div class="quick-tags"><span data-i18n="popular">Populaire :</span><button class="tag" data-service="Batterie">Batterie</button><button class="tag" data-service="Pneus">Pneus</button><button class="tag" data-service="Diagnostic">Diagnostic</button><button class="tag" data-service="Freinage">Freinage</button></div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading"><div><span class="section-kicker" data-i18n="servicesKicker">NOS SERVICES</span><h2 data-i18n="servicesTitle">Une solution pour chaque trajet</h2><p data-i18n="servicesCopy">Trouvez le bon spécialiste pour l'entretien ou la réparation de votre véhicule.</p></div><a href="#garages" class="text-link" data-i18n="allServicesLink">Voir les garages →</a></div>
+      <div class="service-grid">
+        <button class="service-card" data-service="Mécanique"><span class="service-icon">⚙️</span><b data-i18n="mechanic">Mécanique</b><small data-i18n="mechanicSub">Moteur et réparations</small></button>
+        <button class="service-card" data-service="Batterie"><span class="service-icon">🔋</span><b data-i18n="battery">Batterie</b><small data-i18n="batterySub">Démarrage et charge</small></button>
+        <button class="service-card" data-service="Pneus"><span class="service-icon">🛞</span><b data-i18n="tyres">Pneus</b><small data-i18n="tyresSub">Pneus et roues</small></button>
+        <button class="service-card" data-service="Freinage"><span class="service-icon">🛑</span><b data-i18n="brakes">Freinage</b><small data-i18n="brakesSub">Freins et sécurité</small></button>
+        <button class="service-card" data-service="Diagnostic"><span class="service-icon">🖥️</span><b data-i18n="diagnostic">Diagnostic</b><small data-i18n="diagnosticSub">Diagnostic électronique</small></button>
+        <button class="service-card" data-service="Climatisation"><span class="service-icon">❄️</span><b data-i18n="ac">Climatisation</b><small data-i18n="acSub">Entretien et recharge</small></button>
+      </div>
+    </section>
+
+    <section class="section garages-section" id="garages">
+      <div class="section-heading"><div><span class="section-kicker" data-i18n="directory">LE RÉSEAU</span><h2 data-i18n="garagesTitle">Garages à découvrir</h2><p data-i18n="garagesCopy">Des exemples de profils pour découvrir le fonctionnement de la plateforme.</p></div><div class="view-toggle"><button class="active" id="listViewBtn">☷ <span data-i18n="list">Liste</span></button><button id="mapViewBtn">⌖ <span data-i18n="map">Carte</span></button></div></div>
+      <div class="results-note" id="resultsNote" aria-live="polite"></div>
+      <div class="garage-grid" id="garageGrid"></div>
+      <div class="map-placeholder hidden" id="mapPlaceholder"><div class="map-pin">📍</div><h3 data-i18n="mapDemoTitle">Aperçu de la carte</h3><p data-i18n="mapDemoCopy">Connectez Google Maps ou Mapbox pour afficher les garages sur une carte interactive.</p></div>
+    </section>
+
+    <section class="emergency-banner">
+      <div class="emergency-symbol">!</div><div><span class="section-kicker light-kicker" data-i18n="needUrgent">BESOIN D'UNE AIDE RAPIDE ?</span><h2 data-i18n="emergencyTitle">En panne sur la route ?</h2><p data-i18n="emergencyCopy">Trouvez un professionnel mobile qui peut intervenir dans votre zone.</p></div><button class="btn btn-white" id="emergencyBtn" data-i18n="emergencyCta">Demander une assistance →</button>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="section-heading centered"><div><span class="section-kicker" data-i18n="simple">SIMPLE ET TRANSPARENT</span><h2 data-i18n="howTitle">L'aide dont vous avez besoin, en 3 étapes</h2></div></div>
+      <div class="steps"><div class="step"><span class="step-number">01</span><div class="step-icon">📝</div><h3 data-i18n="step1Title">Décrivez le problème</h3><p data-i18n="step1Copy">Indiquez le service recherché, votre ville et le type d'assistance souhaité.</p></div><div class="step"><span class="step-number">02</span><div class="step-icon">🔎</div><h3 data-i18n="step2Title">Comparez les garages</h3><p data-i18n="step2Copy">Consultez les profils, les services et les informations disponibles.</p></div><div class="step"><span class="step-number">03</span><div class="step-icon">🤝</div><h3 data-i18n="step3Title">Contactez et réservez</h3><p data-i18n="step3Copy">Demandez un devis ou contactez directement le garage choisi.</p></div></div>
+    </section>
+
+    <section class="partner-section" id="partners"><div><span class="section-kicker" data-i18n="forPros">POUR LES PROFESSIONNELS</span><h2 data-i18n="partnerTitle">Développez votre garage avec AutoHelp.</h2><p data-i18n="partnerCopy">Créez votre profil, présentez vos services et recevez des demandes de clients dans votre zone.</p></div><a href="mailto:partenaires@autohelp.ma?subject=Inscription%20garage" class="btn btn-primary" data-i18n="joinNetwork">Rejoindre le réseau →</a></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">A</span><span>auto<span class="brand-accent">help</span></span></a><p data-i18n="footerCopy">Une meilleure façon de prendre soin de votre voiture.</p><div class="footer-links"><a href="#how" data-i18n="howLink">Comment ça marche</a><a href="mailto:contact@autohelp.ma" data-i18n="contact">Contact</a><a href="#" data-i18n="privacy">Confidentialité</a><a href="#" data-i18n="terms">Conditions</a></div><small>© <span id="year"></span> AutoHelp. <span data-i18n="rights">Tous droits réservés.</span></small></footer>
+
+  <div class="modal-backdrop hidden" id="requestModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal"><button class="modal-close" id="closeModal" aria-label="Fermer">×</button><span class="section-kicker" data-i18n="requestKicker">DEMANDE D'ASSISTANCE</span><h2 id="modalTitle" data-i18n="modalTitle">Parlons de votre véhicule.</h2><p data-i18n="modalCopy">Laissez vos coordonnées. Cette démonstration enregistre la demande dans ce navigateur.</p>
+      <form id="requestForm" class="request-form">
+        <label><span data-i18n="nameLabel">Votre nom</span><input required name="name" placeholder="Nom complet"></label>
+        <label><span data-i18n="phoneLabel">Téléphone</span><input required name="phone" type="tel" placeholder="+212 6..."></label>
+        <label><span data-i18n="requestCity">Votre ville</span><select required name="city"><option value="">Choisir une ville</option><option>Agadir</option><option>Casablanca</option><option>Rabat</option><option>Marrakech</option><option>Tanger</option><option>Fès</option><option>Autre</option></select></label>
+        <label><span data-i18n="detailsLabel">Que s'est-il passé ?</span><textarea name="details" rows="3" placeholder="Décrivez brièvement le problème..."></textarea></label>
+        <button class="btn btn-primary full-width" type="submit" data-i18n="sendRequest">Envoyer la demande</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
